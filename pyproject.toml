@@ -12,4 +12,20 @@ dependencies = [
     "torch>=2.11.0",
     "tqdm>=4.67.3",
     "xarray>=2026.4.0",
+    "xbatcher",
+]
+
+[tool.uv]
+conflicts = [
+    [{group="dev"}, {group="remote"}]
+]
+
+[dependency-groups]
+dev = ["xbatcher"]
+remote = ["xbatcher"]
+
+[tool.uv.sources]
+xbatcher = [
+    { path = "../xbatcher", editable = true, group = "dev"},
+    { git = "https://github.com/s-kganz/xbatcher/", branch = "main" , group = "remote"}
 ]
