@@ -1,0 +1,5 @@
+ource "/mnt/c/users/rsgal/OneDrive - UW/Desktop/nmfs_xbatcher_tutorial/.venv/bin/activate"
+.venv/
+.ipynb_checkpoints/
+.python-version
+*.egg-info/
