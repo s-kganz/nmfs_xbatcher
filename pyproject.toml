@@ -27,5 +27,5 @@ remote = ["xbatcher"]
 [tool.uv.sources]
 xbatcher = [
     { path = "../xbatcher", editable = true, group = "dev"},
-    { git = "https://github.com/s-kganz/xbatcher/", branch = "main" , group = "remote"}
+    { git = "https://github.com/s-kganz/xbatcher/", branch = "predict" , group = "remote"}
 ]
